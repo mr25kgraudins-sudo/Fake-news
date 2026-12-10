@@ -69,7 +69,7 @@ a {
    padding: 16px;
    font-weight: bold;
    white-space: nowrap;
-   color: white;
+   color: rgb(0, 0, 0);
 }
 
 
@@ -84,8 +84,6 @@ a {
    gap: 30px;
 }
 
-
-/* Lielā ziņa ar bildi */
 .img-1 {
    height: 350px;
    margin-bottom: 10px;
